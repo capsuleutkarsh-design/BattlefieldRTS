@@ -1,4 +1,4 @@
-<p align="center"><img src="screenshots/banner.jpg" alt="Battlefield RTS: a base, its army and the Ring" width="100%"></p>
+<p align="center"><img src="screenshots/banner.jpg" alt="Battlefield RTS: tanks holding off the swarm on Hive World" width="100%"></p>
 
 # Battlefield RTS
 
@@ -35,7 +35,7 @@ Website: https://capsuleutkarsh-design.github.io/battlefield-rts/
 
 **A base on the Home World**
 
-![Battlefield RTS: a base](screenshots/base.jpg)
+![Battlefield RTS: a base](screenshots/home.jpg)
 
 **The Hive Heart on Hive World**
 
