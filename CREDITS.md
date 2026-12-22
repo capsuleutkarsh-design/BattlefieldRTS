@@ -57,6 +57,11 @@ The units' pictures were drawn from these 3D models. Each was changed for the ga
 - Oswald (SIL Open Font License), Vernon Adams
 - Roboto (Apache License 2.0), Google
 
+## Music and voices
+
+- Music for each world, made with Magnific (Google Lyria)
+- Radio voices, made with Magnific (ElevenLabs)
+
 ## Made with
 
 Unity, Blender, Magnific and Claude Code.
