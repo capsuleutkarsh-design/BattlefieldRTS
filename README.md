@@ -18,6 +18,12 @@ Website: https://capsuleutkarsh-design.github.io/battlefield-rts/
 
 ## The planets
 
+<p>
+<img src="screenshots/home.jpg" alt="Home World: gunships over a river, a tank column and a burning town" width="32%">
+<img src="screenshots/hive.jpg" alt="Hive World: the Hive Heart and its swarm" width="32%">
+<img src="screenshots/jungle.jpg" alt="Hunting World: a Warden under the moon" width="32%">
+</p>
+
 - **Home World:** the war with the Directorate. Roads, rivers and seas; enemy bases that build, trade artillery fire and fly.
 - **Hive World:** a dead grey world with one living hive. Nests hatch without end, and the red resin round them slows your tracks and feeds the swarm. Hovers and aircraft don't touch it. Burn the nests.
 - **Hunting World:** a green jungle where the Wardens hunt your best unit, unseen until they strike. Scouts, radars and floodlights show them.
@@ -33,19 +39,7 @@ Website: https://capsuleutkarsh-design.github.io/battlefield-rts/
 
 ## Screenshots
 
-**A base on the Home World**
-
-![Battlefield RTS: a base](screenshots/home.jpg)
-
-**The Hive Heart on Hive World**
-
-![Battlefield RTS: the hive](screenshots/hive.jpg)
-
-**Hunting World**
-
-![Battlefield RTS: the jungle](screenshots/jungle.jpg)
-
-**Campaign and battle screens**
+The campaign and a battle, from earlier versions; the ground, light and menus look better now.
 
 <p>
 <img src="screenshots/campaign.jpg" alt="Battlefield RTS: the campaign" width="49%">
