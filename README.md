@@ -56,6 +56,6 @@ Website: https://capsuleutkarsh-design.github.io/battlefield-rts/
 
 Battlefield RTS is free to play, made by Utkarsh Tripathi. It is not for sale. Please do not re-upload the game or remove the author's name. See [LICENSE.md](LICENSE.md).
 
-The 3D models the units were drawn from are by many artists, listed in [CREDITS.md](CREDITS.md) and on the game's Credits screen.
+Credits, and the artists whose models were used up to version 1.22: [CREDITS.md](CREDITS.md).
 
 Questions and bug reports: [Issues](https://github.com/capsuleutkarsh-design/BattlefieldRTS/issues) or [capsuleutkarsh@gmail.com](mailto:capsuleutkarsh@gmail.com)
